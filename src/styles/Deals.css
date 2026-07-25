@@ -1,0 +1,16 @@
+.deals{
+  padding:70px 8%;
+  background:#ffffff;
+}
+
+.deals h2{
+  text-align:center;
+  margin-bottom:35px;
+  font-size:36px;
+}
+
+.deals-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
